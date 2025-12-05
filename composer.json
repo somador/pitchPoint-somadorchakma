@@ -1,0 +1,7 @@
+{
+    "name": "hp/pitch-point",
+    "description": "PitchPoint web application testing",
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
+}
